@@ -1,5 +1,22 @@
 # Changelog
 
+## [3.0.0](https://github.com/Visma-SmartSkill/list.js/compare/list.js@v2.5.0...list.js@v3.0.0) (2026-12-03)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** list.utils.naturalSort is now string-natural-compare v3. It throws on non-string arguments, and .caseInsensitive and .alphabet are replaced by an options
+
+### Bug Fixes
+
+* make sure templater really gets a trusted type api object ([c0fd622](https://github.com/Visma-SmartSkill/list.js/commit/c0fd622ed69fa7ae99c7da465f407b674e6c35e0))
+* use DOMPurify correctly ([f020f9f](https://github.com/Visma-SmartSkill/list.js/commit/f020f9fd3847971313aecd0c1d446436ac9508ea))
+
+
+### Miscellaneous Chores
+
+* **deps:** move to Node 24 and upgrade dependencies ([84f06b7](https://github.com/Visma-SmartSkill/list.js/commit/84f06b772ad05ee2bc128ae7983d0db140f99131))
+
 ## [2.5.0](https://github.com/Visma-SmartSkill/list.js/compare/list.js@v2.4.0...list.js@v2.5.0) (2026-06-29)
 
 
